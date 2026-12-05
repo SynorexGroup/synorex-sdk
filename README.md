@@ -1,21 +1,23 @@
 # Synorex SDK
 
-Synorex SDK is the planned developer library for calling Synorex APIs directly from your own application or backend. JavaScript and TypeScript are the initial targets.
+**Build Synorex into the software you already use.**
 
-> **Status: Planning.** This repository contains documentation only. No package, supported methods, or runnable examples have been released.
+Synorex SDK is the planned developer library for using Synorex APIs from your own application or backend. Its goal is to give teams a consistent way to access the platform without writing and maintaining every HTTP request themselves.
 
-## Planned scope
+> **Product preview.** This README describes the vision. There is no published SDK package, API coverage guarantee, or install guide yet.
 
-- Provide a typed client for supported Synorex API endpoints.
-- Document authentication, errors, and pagination where applicable.
-- Include examples tested against the supported API for the first release.
+## What we want to make possible
 
-## Roadmap
+- **Bring Synorex into an internal dashboard.** Show projects and their status inside a tool your team already uses.
+- **Connect your own workflows.** Use supported Synorex APIs from a backend service instead of asking someone to copy information between systems.
+- **Build on a predictable API client.** Start with JavaScript and TypeScript, with typed responses and documented authentication, errors, and pagination for supported endpoints.
 
-Agree on the shared API and authentication contract, implement a small set of read-only calls, then publish a versioned package with installation instructions and runnable examples. This repository does not promise support for any API until it is documented for a release.
+The first release is planned around a small set of read-only operations. Package names, supported endpoints, and runnable examples will be documented here once verified.
 
-## Which Synorex tool do I need?
+## Part of the Synorex developer tools
 
-Use the SDK to integrate Synorex in code. Start at [Synorex MCP](https://github.com/SynorexGroup/synorex-mcp) for the developer overview and AI assistant integration, or see the [Synorex CLI](https://github.com/SynorexGroup/synorex-cli) for terminal and CI workflows.
+Use **SDK** when you want to integrate Synorex in code. Start at [Synorex MCP](https://github.com/SynorexGroup/synorex-mcp) for the developer overview and AI assistant access, or use the [Synorex CLI](https://github.com/SynorexGroup/synorex-cli) for terminal and CI workflows.
 
-Synorex · The Platform Behind Your Business.
+[MCP](https://github.com/SynorexGroup/synorex-mcp) · [CLI](https://github.com/SynorexGroup/synorex-cli) · [SDK](https://github.com/SynorexGroup/synorex-sdk)
+
+**Synorex** · The Platform Behind Your Business.
